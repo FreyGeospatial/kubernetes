@@ -42,6 +42,12 @@ Help you organize and isolate workloads.
 - Delete the active minikube cluster with `minikube delete`. 
 
 ### kubectl, kubectx, etc
+- `kubectl scale --replicas=<n> <kind>/<name>` # manually scale a resource
+
+- `kubectl create -f manifest.yaml` # manually create a resource from a file. Can be pod, deployment, replicaset, etc
+
+- `kubectl run <name> --image=<image>` # manually create and run a pod. It cannot create any other resource type
+
 - `kubectl explain <resource>` # gets documentation on resource and its required fields
 
 - `kubectl config current-context` # gets the current environment
