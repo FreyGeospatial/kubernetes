@@ -42,6 +42,7 @@ Help you organize and isolate workloads.
 - Delete the active minikube cluster with `minikube delete`. 
 
 ### kubectl, kubectx, etc
+- `kubectl explain <resource>` # gets documentation on resource and its required fields
 
 - `kubectl config current-context` # gets the current environment
 
