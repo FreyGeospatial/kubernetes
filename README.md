@@ -43,6 +43,8 @@ Help you organize and isolate workloads.
 
 ### kubectl, kubectx, etc
 
+- `k expose <resource kind> <existing resource name> --port=<expose on port> --name=<name of the service you are creating>`
+
 - `kubectl scale --replicas=<n> <kind>/<name>` # manually scale a resource
 
 - `kubectl create -f manifest.yaml` # manually create a resource from a file. Can be pod, deployment, replicaset, etc. `-f` specifies that manifest file is expected, but you can skip that and just specify the resource type via cli instead.
