@@ -49,7 +49,7 @@ Help you organize and isolate workloads.
 
 - `kubectl run <name> --image=<image>` # manually create and run a pod. It cannot create any other resource type, and as such should only be used for temporary work. Without replicaset, controller, or deployment, a failed pod cannot fix itself. A deployment can, however.
 
-- `kubectl explain <resource>` # gets documentation on resource and its required fields
+- `kubectl explain <resource>` # gets documentation on resource and its required fields. can also specify `<resource.subtype>` such as `Pod.spec`
 
 - `kubectl api-resources` # returns list of all resource types, their shortnames, whether namespaces are required, their API versions, etc
 
